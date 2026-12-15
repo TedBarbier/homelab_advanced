@@ -107,14 +107,13 @@ Notes :
 ## 🗓️ Roadmap & Suivi
 
 - [x] Réception et inventaire du matériel (FW4C, switch, 2x M920Q, DS223, Pi4)
-- [ ] Installation OPNsense + configuration WAN/LAN de base
-- [ ] Configuration VLAN sur le switch (802.1Q)
-- [ ] Câblage physique selon le plan ci-dessus
-- [ ] Installation Proxmox sur les 2 ThinkCentre + cluster
-- [ ] Décision QDevice (Pi4) pour le quorum
-- [ ] Migration NAS Synology (données depuis la v1)
-- [ ] Configuration WireGuard sur OPNsense
-- [ ] Règles de filtrage inter-VLAN
+- [x] Installation OPNsense + configuration WAN/LAN de base
+- [x] Configuration VLAN sur le switch (802.1Q)
+- [x] Câblage physique selon le plan ci-dessus
+- [x] Installation Proxmox sur les 2 ThinkCentre + cluster
+- [x] Décision QDevice (Pi4) pour le quorum
+- [x] Configuration WireGuard sur OPNsense
+- [x] Règles de filtrage inter-VLAN
 - [ ] Monitoring (CPU/RAM/Temp, ex: Uptime Kuma ou Grafana/Prometheus léger)
 - [ ] Décision service(s) DMZ (si besoin d'exposer quelque chose publiquement)
 
